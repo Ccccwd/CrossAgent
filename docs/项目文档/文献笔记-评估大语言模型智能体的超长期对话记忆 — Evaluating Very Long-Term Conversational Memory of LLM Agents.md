@@ -35,3 +35,5 @@ Adyasha Maharana 等，*Evaluating Very Long-Term Conversational Memory of LLM A
 | 另一账号问“我上次买了什么” | 不取用前一账号的记录，作为独立隔离测试 |
 
 结合[客服摘要](文献笔记-CSDS：面向客服对话摘要的细粒度中文数据集%20—%20CSDS：%20A%20Fine-Grained%20Chinese%20Dataset%20for%20Customer%20Service%20Dialogue%20Summarization.md)，建议完整历史保留证据，摘要用于定位，当前轮只带入和问题相关的资料。用户偏好不能作为商品事实。
+
+**补充方法与对照**。第 34 篇提供按话题组织与重排记忆的方法。对每个回访问题保存标准历史消息编号，依次给定标准记忆、系统检出的记忆、空历史。前两者差异用于定位召回问题，标准记忆下仍答错则查生成或冲突处理。对纠正和删除样例同时查旧摘要是否仍被取回。
