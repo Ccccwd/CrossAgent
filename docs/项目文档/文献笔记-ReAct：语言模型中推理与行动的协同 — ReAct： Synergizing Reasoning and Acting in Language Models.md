@@ -2,6 +2,8 @@
 
 Shunyu Yao 等，*ReAct: Synergizing Reasoning and Acting in Language Models*，ICLR 2023。引用键 `yao2023react`。[会议页面](https://openreview.net/forum?id=WE_vluYUL-X) · [本地全文](../../论文及材料/材料/5016_react_synergizing_reasoning_an.pdf) · [清单第 6 篇](04文献调研记录.md)
 
+2026-12-24 核对 [ICLR 2023 论文集目录第 84 页](https://www.proceedings.com/content/075/075096webtoc.pdf#page=84)。ReAct 起页为 30084，下一篇起页为 30117，结合会议版 PDF 共 33 页，著录页码为 30084–30116。以下研读定位仍用单篇 PDF 页码。
+
 2026-12-22 研读会议版 PDF 第 1–9 页，核对表 1–4、附录 A、WebShop 提示与轨迹（第 22、31 页）及附录 E 失败例。建议作为智能体机制的核心文献。
 
 ## 方法与对照
